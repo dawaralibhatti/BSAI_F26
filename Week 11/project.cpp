@@ -4,10 +4,12 @@
 #include <iostream>
 using namespace std;
 
-int main() {
+int main() 
+{
     int choice;
 
-    do {
+    do 
+    {
         cout << "\n===== MCQ TEST SYSTEM =====\n";
         cout << "1. Teacher login\n";
         cout << "2. Student: take test\n";
@@ -16,7 +18,8 @@ int main() {
         cout << "Choice: ";
         cin >> choice;
 
-        switch (choice) {
+        switch (choice) 
+        {
         case 1:
             cout << "Opening teacher login...\n";
             break;
@@ -32,7 +35,8 @@ int main() {
         default:
             cout << "Invalid choice. Enter 0, 1, 2 or 3.\n";
         }
-    } while (choice != 0);
+    } 
+    while (choice != 0);
 
     return 0;
 }
